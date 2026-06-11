@@ -1,0 +1,28 @@
+.player-card {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px;
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+}
+.pc-avatar {
+    width: 40px; height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+    background: var(--bg-hover);
+}
+.pc-info   { display: flex; flex-direction: column; flex: 1; gap: 2px; }
+.pc-name   { font-weight: 700; font-size: 14px; }
+.pc-real   { font-size: 12px; color: var(--text-2); }
+.pc-role {
+    font-size: 11px;
+    font-weight: 800;
+    font-family: 'Syne', sans-serif;
+    color: var(--accent);
+    background: var(--accent-dim);
+    padding: 3px 8px;
+    border-radius: 4px;
+    letter-spacing: 0.05em;
+}

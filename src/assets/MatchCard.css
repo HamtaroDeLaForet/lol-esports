@@ -1,0 +1,78 @@
+.match-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 16px;
+    transition: border-color 0.15s;
+}
+.match-card:hover { border-color: var(--accent-dim); }
+.match-card.live  { border-color: var(--live); box-shadow: 0 0 12px rgba(249,115,22,0.15); }
+
+.match-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+}
+.match-league { color: var(--text-2); font-size: 12px; }
+.match-date   { color: var(--text-3); font-size: 12px; }
+
+.badge-live {
+    color: var(--live);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    animation: pulse 1.5s infinite;
+}
+@keyframes pulse { 0%,100% { opacity:1 } 50% { opacity:0.4 } }
+
+.match-body {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+.match-team {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex: 1;
+}
+.match-team.right {
+    flex-direction: row-reverse;
+    text-align: right;
+}
+.team-logo {
+    width: 36px;
+    height: 36px;
+    object-fit: contain;
+}
+.team-name  { font-weight: 600; font-size: 15px; }
+.team-score {
+    font-family: 'Syne', sans-serif;
+    font-size: 22px;
+    font-weight: 800;
+    color: var(--accent);
+}
+.match-vs {
+    font-family: 'Syne', sans-serif;
+    font-size: 13px;
+    font-weight: 800;
+    color: var(--text-3);
+    letter-spacing: 0.1em;
+}
+
+.match-footer {
+    margin-top: 14px;
+    padding-top: 10px;
+    border-top: 1px solid var(--border);
+}
+.match-format { color: var(--text-3); font-size: 11px; }
+
+.match-name {
+    color: var(--text-2);
+    font-size: 12px;
+    font-weight: 600;
+    display: block;
+    margin-bottom: 4px;
+}
