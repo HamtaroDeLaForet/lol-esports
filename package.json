@@ -1,4 +1,5 @@
 {
+  "// [SecureScan] Correction proposée (a03.supply.npm_audit.postcss)": "Sévérité : high.  — // Mettre à jour la dépendance vers la version corrigée\r\nnpm audit fix",
   "name": "lol-esports",
   "private": true,
   "version": "0.0.0",
